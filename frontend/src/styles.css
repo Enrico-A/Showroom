@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --color-surface: oklch(0.97 0.01 95.2);
+  --color-panel: oklch(0.93 0.03 82.4);
+  --color-ink: oklch(0.24 0.02 39.5);
+  --color-accent: oklch(0.56 0.17 45.1);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, color-mix(in srgb, var(--color-panel) 70%, white) 0%, transparent 50%),
+    linear-gradient(180deg, #fffdf8 0%, #f5efe3 100%);
+  color: var(--color-ink);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
